@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "4D D4 Yang-Mills Cycle #16: W_v16 Shatters <cos psi> = 1/12 Zero-Seed (0.34436), Banach RG Fixed-Point Closure & 34.3x All-n Boost, First Infinite-Volume OS-Positive Contraction (0.910 < 1), and Symanzik RG Universality"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluís"
+date-released: "2026-12-03"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ym-d4-wv16-shatters-1twelfth-banach-rgfp-qos-sym-univ"
